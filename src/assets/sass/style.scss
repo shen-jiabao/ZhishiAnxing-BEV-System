@@ -1,0 +1,12 @@
+* {
+    box-sizing: border-box;
+    user-select: none;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    margin: unset;
+    /* 车载深色基调，避免宽屏白边空洞 */
+    background: #0a1424;
+}

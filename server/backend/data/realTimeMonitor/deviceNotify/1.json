@@ -1,0 +1,1 @@
+{"id":1,"name":"前方有车辆急刹","description":"前方有车辆急刹，请注意安全","poster":"http://localhost:3000/upload/images/deviceNotify1.png","video":"http://localhost:3000/upload/videos/monitor.mp4","level":1,"position":"前方","distance":20,"object":{"type":"小轿车","color":"白色"},"behavior":"紧急刹车","timestamp":1749555441130,"status":true}

@@ -1,0 +1,32 @@
+{
+	"type": "module",
+	"compilerOptions": {
+		"target": "ES2022",
+		"lib": [
+			"ES2024"
+		],
+		"module": "NodeNext",
+		"moduleResolution": "NodeNext",
+		"outDir": "./server-dist",
+		"rootDir": "./server",
+		"strict": true,
+		"types": [
+			"node"
+		],
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"forceConsistentCasingInFileNames": true,
+		// "baseUrl": "./server",
+		// "paths": {
+		// 	"@/*": [
+		// 		"backend/*"
+		// 	]
+		// }
+	},
+	"include": [
+		"server/**/*.ts"
+	],
+	"exclude": [
+		"node_modules"
+	]
+}
